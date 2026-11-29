@@ -121,3 +121,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `felsen-master.glb` (15 MB, alle 1,95 Mio. Dreiecke, gepackt): Drive-Export des Users (59 MB, 2K), Original nur in
   seinem Drive. Gut: ein großer runder Findling und kleinere Steine, Moos, Risse (die Risse wirken etwas wie ein
   Panzer-Muster). `--art=gebaeude`; 30k sieht wie 300k aus.
+
+## Kulisse: Birke (29.11.2026)
+- `birke-master.glb` (15 MB, alle 1,83 Mio. Dreiecke, gepackt): Drive-Export des Users (55 MB, 2K), Original nur in
+  seinem Drive. **Schwach:** weiße Rinde gut, aber statt einer Krone nur wenige große, blasse Blattklumpen an dünnen
+  Ästen; wirkt kahl. Der User entscheidet (behalten, neu erzeugen oder nur Kiefern nehmen).
