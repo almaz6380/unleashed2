@@ -132,3 +132,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   offen; der Inhalt ist dunkel (eher Ketten und Reifen als glänzende Münzen). `--art=gebaeude`.
 - `keule-frostriese-original.glb` (21 MB, 1,91 Mio. Dreiecke): sehr gut. Knorriger Stamm, Eisenbänder mit Nieten, Eis am
   Kopf, Lederwicklung am Griff. `--art=waffe` (Ausrichtung wird erkannt).
+
+## Feuerstelle (29.11.2026, direkt im Chat, 4K)
+- `feuerstelle-original.glb` (24 MB, 1,97 Mio. Dreiecke): gut. Steinring, aufgeschichtete Scheite, Asche,
+  Bratspieß auf zwei Astgabeln, wie verlangt ohne Flammen (Feuer, Funken, Rauch und Licht kommen aus dem Code).
+  `--art=gebaeude`; 30k sieht wie 300k aus. Für das Dorf in 3D (vom User noch zu bestätigen).
