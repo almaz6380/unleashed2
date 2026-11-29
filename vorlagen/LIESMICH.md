@@ -111,3 +111,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   1,88 Mio. Dreiecke, Farbe/ORM/Normal in 4K, gltfpack/Meshopt, ohne Skelett, schaut nach +x.
 - `dorfwache-fuer-mixamo.zip` (1,0 MB): Hilfsfigur für Mixamo, 24.000 Dreiecke, 178 cm.
 - `mixamo/dorfwache/` (kommt noch): wie beim Axtkämpfer.
+
+## Kulisse: Kiefer (29.11.2026)
+- `kiefer-master.glb` (15 MB, alle 1,94 Mio. Dreiecke, gepackt): aus dem Drive-Export des Users (58 MB, 2K), Original
+  nur in seinem Drive. Gut: dichte Nadelbüschel, Aststummel am Stamm, Wurzeln liegen oben auf (keine Erdplatte).
+  Fassungen mit `figur-stufen.mjs … kiefer --art=gebaeude`; 30k sieht wie 300k aus. Ersetzt die Kegel-Bäume im Probekampf.
