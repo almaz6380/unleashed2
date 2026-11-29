@@ -126,3 +126,9 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `birke-master.glb` (15 MB, alle 1,83 Mio. Dreiecke, gepackt): Drive-Export des Users (55 MB, 2K), Original nur in
   seinem Drive. **Schwach:** weiße Rinde gut, aber statt einer Krone nur wenige große, blasse Blattklumpen an dünnen
   Ästen; wirkt kahl. Der User entscheidet (behalten, neu erzeugen oder nur Kiefern nehmen).
+
+## Schatztruhe und Keule des Frostriesen (29.11.2026, direkt im Chat, 4K)
+- `truhe-original.glb` (20 MB, 1,89 Mio. Dreiecke): gut. Eichenholz mit Eisenbändern und Nieten, Schloss, Deckel halb
+  offen; der Inhalt ist dunkel (eher Ketten und Reifen als glänzende Münzen). `--art=gebaeude`.
+- `keule-frostriese-original.glb` (21 MB, 1,91 Mio. Dreiecke): sehr gut. Knorriger Stamm, Eisenbänder mit Nieten, Eis am
+  Kopf, Lederwicklung am Griff. `--art=waffe` (Ausrichtung wird erkannt).
