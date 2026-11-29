@@ -137,3 +137,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `feuerstelle-original.glb` (24 MB, 1,97 Mio. Dreiecke): gut. Steinring, aufgeschichtete Scheite, Asche,
   Bratspieß auf zwei Astgabeln, wie verlangt ohne Flammen (Feuer, Funken, Rauch und Licht kommen aus dem Code).
   `--art=gebaeude`; 30k sieht wie 300k aus. Für das Dorf in 3D (vom User noch zu bestätigen).
+
+## Baumaterial (29.11.2026)
+- `baumaterial-master.glb` (15 MB, alle 1,92 Mio. Dreiecke, gepackt): Drive-Export des Users (60 MB, 2K), Original nur in
+  seinem Drive. Gut: Stapel aus groben Stämmen, daneben Bretter, oben Holzhammer und Seil. `--art=gebaeude`.
+  Für Bauplätze im Dorf in 3D (vom User noch zu bestätigen).
