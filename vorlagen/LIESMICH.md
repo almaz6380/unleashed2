@@ -142,3 +142,7 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `baumaterial-master.glb` (15 MB, alle 1,92 Mio. Dreiecke, gepackt): Drive-Export des Users (60 MB, 2K), Original nur in
   seinem Drive. Gut: Stapel aus groben Stämmen, daneben Bretter, oben Holzhammer und Seil. `--art=gebaeude`.
   Für Bauplätze im Dorf in 3D (vom User noch zu bestätigen).
+
+## Baugerüst (29.11.2026)
+- `geruest-master.glb` (17 MB, alle 1,88 Mio. Dreiecke, gepackt): Drive-Export (2K), Original nur im Drive des Users.
+  Gut: Stangen mit Seil gebunden, Bretterboden, Leiter. `--art=gebaeude`. Im Dorf neben einem Gebäude im Ausbau.
