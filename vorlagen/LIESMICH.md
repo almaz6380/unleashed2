@@ -116,3 +116,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `kiefer-master.glb` (15 MB, alle 1,94 Mio. Dreiecke, gepackt): aus dem Drive-Export des Users (58 MB, 2K), Original
   nur in seinem Drive. Gut: dichte Nadelbüschel, Aststummel am Stamm, Wurzeln liegen oben auf (keine Erdplatte).
   Fassungen mit `figur-stufen.mjs … kiefer --art=gebaeude`; 30k sieht wie 300k aus. Ersetzt die Kegel-Bäume im Probekampf.
+
+## Kulisse: Felsen (29.11.2026)
+- `felsen-master.glb` (15 MB, alle 1,95 Mio. Dreiecke, gepackt): Drive-Export des Users (59 MB, 2K), Original nur in
+  seinem Drive. Gut: ein großer runder Findling und kleinere Steine, Moos, Risse (die Risse wirken etwas wie ein
+  Panzer-Muster). `--art=gebaeude`; 30k sieht wie 300k aus.
