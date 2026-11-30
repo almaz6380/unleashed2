@@ -146,3 +146,8 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 ## Baugerüst (29.11.2026)
 - `geruest-master.glb` (17 MB, alle 1,88 Mio. Dreiecke, gepackt): Drive-Export (2K), Original nur im Drive des Users.
   Gut: Stangen mit Seil gebunden, Bretterboden, Leiter. `--art=gebaeude`. Im Dorf neben einem Gebäude im Ausbau.
+
+## Boden-Bilder (30.11.2026)
+- `boden/gras-karte.png`, `erde-karte.png`, `sand-karte.png`, `weg-karte.png`: aus Gemini, vorläufig nur als
+  Ausschnitt aus Bildschirmfotos (mit runden Ecken und Knopf). Gras und Erde gut, Sand nur in Ordnung, Weg nicht
+  benutzt. Sobald die Original-Bilder da sind, hier ablegen und die Spiel-Fassungen neu bauen.
