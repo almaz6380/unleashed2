@@ -151,3 +151,7 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `boden/gras-karte.png`, `erde-karte.png`, `sand-karte.png`, `weg-karte.png`: aus Gemini, vorläufig nur als
   Ausschnitt aus Bildschirmfotos (mit runden Ecken und Knopf). Gras und Erde gut, Sand nur in Ordnung, Weg nicht
   benutzt. Sobald die Original-Bilder da sind, hier ablegen und die Spiel-Fassungen neu bauen.
+- Originale (30.11.2026, je 1024²): `boden/gras-original.webp`, `erde-original.webp`, `weg-original.webp` (nicht
+  benutzt), `sand-neu-original.webp` (neuer Sand nach dem zweiten Prompt, gleichmäßig mit Muscheln). Gras und Sand
+  sind von Gemini im Bild selbst 2×2 wiederholt; `boden-kachel.py` gleicht die Flecken aus. Die `*-karte.png`
+  (Bildschirmfotos) sind damit überholt.
