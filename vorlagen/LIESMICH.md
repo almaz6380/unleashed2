@@ -155,3 +155,7 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   benutzt), `sand-neu-original.webp` (neuer Sand nach dem zweiten Prompt, gleichmäßig mit Muscheln). Gras und Sand
   sind von Gemini im Bild selbst 2×2 wiederholt; `boden-kachel.py` gleicht die Flecken aus. Die `*-karte.png`
   (Bildschirmfotos) sind damit überholt.
+
+## Stufen für das eigene Dorf (ab 1.12.2026)
+- `langhaus-stufe2-original.glb` (24 MB, 1,93 Mio. Dreiecke, 4K): S.1 Langhaus Stufe 2. Sehr gut: Steinsockel,
+  Schindeldach, Drachenköpfe an beiden Giebeln, Doppeltür mit zwei bemalten Schilden, Anbau mit eigener Tür, Brennholz.
