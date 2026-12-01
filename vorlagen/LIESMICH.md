@@ -170,3 +170,6 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   (kräftigere Beine auf Steinfüßen, geschlossene Plattform, Leiter, Horn).
 - `wachturm-stufe3-master.glb` (16 MB, alle 1,90 Mio. Dreiecke, gepackt; Original 66 MB nur im Drive): S.17 Wachturm
   Stufe 3. Sehr gut: steinerner Unterbau mit Tür, Holzgeschoss mit Brüstung voller Schilde, steiles Dach.
+- `lehmgrube-stufe1/2/3-master.glb` (je etwa 15 MB, alle Dreiecke, gepackt; Originale 62–67 MB nur im Drive): S.5–S.7
+  Lehmgrube. Alle sehr gut: 1 Grube mit Holzrahmen, Leiter, Eimern; 2 Holzwände, Rampe, Trockenschuppen mit Ziegeln;
+  3 Seilzug, Brennofen aus Ziegeln, Ziegel-Paletten, langer Trockenschuppen.
