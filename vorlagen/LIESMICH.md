@@ -164,3 +164,5 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   bemalter Schilde an beiden Seiten, rote und blaue Banner.
 - `palisade-stufe3-master.glb` (15 MB, alle 1,84 Mio. Dreiecke, gepackt; Original 58 MB nur im Drive): S.19 neu,
   Palisade Stufe 3. Sehr gut: Feldsteinmauer, darauf durchgehend spitze Stämme mit Eisenbändern, Enden gerade.
+- `palisade-stufe2-master.glb` (15 MB, alle 1,88 Mio. Dreiecke, gepackt; Original 63 MB nur im Drive): S.18 neu,
+  Palisade Stufe 2. Sehr gut: dichte spitze Stämme mit Eisenbändern auf Feldstein-Fundament, kein Steg, Enden gerade.
