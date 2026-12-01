@@ -159,3 +159,6 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 ## Stufen für das eigene Dorf (ab 1.12.2026)
 - `langhaus-stufe2-original.glb` (24 MB, 1,93 Mio. Dreiecke, 4K): S.1 Langhaus Stufe 2. Sehr gut: Steinsockel,
   Schindeldach, Drachenköpfe an beiden Giebeln, Doppeltür mit zwei bemalten Schilden, Anbau mit eigener Tür, Brennholz.
+- `langhaus-stufe3-master.glb` (15 MB, alle 1,81 Mio. Dreiecke, gepackt; Original 59 MB nur im Drive des Users): S.2
+  Langhaus Stufe 3. Sehr gut: Stein-Erdgeschoss, Holz darüber, Drachenköpfe, geschnitzte Doppeltür mit Pfosten, Reihen
+  bemalter Schilde an beiden Seiten, rote und blaue Banner.
