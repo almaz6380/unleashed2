@@ -166,3 +166,7 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   Palisade Stufe 3. Sehr gut: Feldsteinmauer, darauf durchgehend spitze Stämme mit Eisenbändern, Enden gerade.
 - `palisade-stufe2-master.glb` (15 MB, alle 1,88 Mio. Dreiecke, gepackt; Original 63 MB nur im Drive): S.18 neu,
   Palisade Stufe 2. Sehr gut: dichte spitze Stämme mit Eisenbändern auf Feldstein-Fundament, kein Steg, Enden gerade.
+- `wachturm-stufe2-original.glb` (19 MB, 1,92 Mio. Dreiecke): S.16 Wachturm Stufe 2. Gut, aber dem ersten Wachturm ähnlich
+  (kräftigere Beine auf Steinfüßen, geschlossene Plattform, Leiter, Horn).
+- `wachturm-stufe3-master.glb` (16 MB, alle 1,90 Mio. Dreiecke, gepackt; Original 66 MB nur im Drive): S.17 Wachturm
+  Stufe 3. Sehr gut: steinerner Unterbau mit Tür, Holzgeschoss mit Brüstung voller Schilde, steiles Dach.
