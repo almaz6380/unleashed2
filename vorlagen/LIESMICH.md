@@ -162,3 +162,5 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `langhaus-stufe3-master.glb` (15 MB, alle 1,81 Mio. Dreiecke, gepackt; Original 59 MB nur im Drive des Users): S.2
   Langhaus Stufe 3. Sehr gut: Stein-Erdgeschoss, Holz darüber, Drachenköpfe, geschnitzte Doppeltür mit Pfosten, Reihen
   bemalter Schilde an beiden Seiten, rote und blaue Banner.
+- `palisade-stufe3-master.glb` (15 MB, alle 1,84 Mio. Dreiecke, gepackt; Original 58 MB nur im Drive): S.19 neu,
+  Palisade Stufe 3. Sehr gut: Feldsteinmauer, darauf durchgehend spitze Stämme mit Eisenbändern, Enden gerade.
