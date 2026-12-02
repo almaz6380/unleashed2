@@ -173,3 +173,6 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `lehmgrube-stufe1/2/3-master.glb` (je etwa 15 MB, alle Dreiecke, gepackt; Originale 62–67 MB nur im Drive): S.5–S.7
   Lehmgrube. Alle sehr gut: 1 Grube mit Holzrahmen, Leiter, Eimern; 2 Holzwände, Rampe, Trockenschuppen mit Ziegeln;
   3 Seilzug, Brennofen aus Ziegeln, Ziegel-Paletten, langer Trockenschuppen.
+- `holzfaellerlager-stufe2-master.glb` (15 MB, alle Dreiecke, gepackt; Original 63 MB nur im Drive): S.3
+  Holzfällerlager Stufe 2. Gut: Blockhütte auf Steinsockel, offener Schuppen voller Brennholz, Karren, Sägebock,
+  Hackklotz mit Axt. Im Spiel um 270° gedreht, damit Hüttentür und Karren nach vorn zeigen.
