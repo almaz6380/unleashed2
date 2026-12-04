@@ -176,3 +176,5 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
 - `holzfaellerlager-stufe2-master.glb` (15 MB, alle Dreiecke, gepackt; Original 63 MB nur im Drive): S.3
   Holzfällerlager Stufe 2. Gut: Blockhütte auf Steinsockel, offener Schuppen voller Brennholz, Karren, Sägebock,
   Hackklotz mit Axt. Im Spiel um 270° gedreht, damit Hüttentür und Karren nach vorn zeigen.
+- `mixamo/axtkaempfer/` (4.12.): Mixamo-Bewegungen des Axtkämpfers als FBX: breathing-idle (mit Figur), running,
+  attack-downward, attack-horizontal, walking-to-dying. Daraus `vikings/modelle/axtkaempfer-80k.glb` und `-250k.glb`.
