@@ -178,3 +178,4 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   Hackklotz mit Axt. Im Spiel um 270° gedreht, damit Hüttentür und Karren nach vorn zeigen.
 - `mixamo/axtkaempfer/` (4.12.): Mixamo-Bewegungen des Axtkämpfers als FBX: breathing-idle (mit Figur), running,
   attack-downward, attack-horizontal, walking-to-dying. Daraus `vikings/modelle/axtkaempfer-80k.glb` und `-250k.glb`.
+- `mixamo/schildtraeger/`, `mixamo/draugr/`, `mixamo/frostriese/` (4.12.): dieselben fünf Bewegungen je Figur.
