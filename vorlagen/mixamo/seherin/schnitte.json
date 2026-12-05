@@ -1,0 +1,4 @@
+[{"datei":"breathing-idle","name":"steh","von":0,"bis":99,"ort":true},
+ {"datei":"running","name":"lauf","von":0,"bis":99,"ort":true},
+ {"datei":"magic-attack","name":"schlag1","von":0.62,"bis":1.32,"ort":true},
+ {"datei":"walking-to-dying","name":"tod","von":1.0,"bis":2.6,"ort":"start"}]

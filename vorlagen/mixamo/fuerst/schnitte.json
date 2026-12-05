@@ -1,0 +1,7 @@
+[
+  { "datei": "breathing-idle", "name": "steh", "von": 0, "bis": 99, "ort": true },
+  { "datei": "running", "name": "lauf", "von": 0, "bis": 99, "ort": true },
+  { "datei": "sword-slash", "name": "schlag1", "von": 0.30, "bis": 1.00, "ort": true },
+  { "datei": "sword-attack", "name": "schlag2", "von": 0.22, "bis": 0.92, "ort": true },
+  { "datei": "walking-to-dying", "name": "tod", "von": 1.0, "bis": 2.6, "ort": "start" }
+]
