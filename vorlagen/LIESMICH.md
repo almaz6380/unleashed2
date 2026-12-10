@@ -178,6 +178,10 @@ Gepackte Master (Drive-Exporte, 2K, Originale nur im Drive): `werft-master.glb`,
   Hackklotz mit Axt. Im Spiel um 270° gedreht, damit Hüttentür und Karren nach vorn zeigen.
 - `eisenmine-stufe2-original.glb` (23 MB, 1,97 Mio. Dreiecke, 10.12.): S.8 Eisenmine Stufe 2. Gut: Stollen im Fels mit
   Holzrahmen und Tür, Gleise mit zwei Erzkarren, Werkzeughütte, Erzhaufen. Im Spiel um 270° gedreht (Stollen nach vorn).
+- `vorratshaus-stufe2-master.glb` (16 MB, alle Dreiecke, gepackt; Original 62 MB nur im Drive, 10.12.): S.10 Vorratshaus
+  Stufe 2. Sehr gut: Speicher auf Steinsäulen, Treppe, Vordach mit Fässern, Säcken und Kisten.
+- `schmiede-stufe2-master.glb` (16 MB, alle Dreiecke, gepackt; Original 63 MB nur im Drive, 10.12.): S.12 Schmiede
+  Stufe 2. Gut: offene Werkstatt mit Esse, Blasebalg, zwei Ambossen, Waffenregal; das Dach ist heller als im Bild.
 - `mixamo/axtkaempfer/` (4.12.): Mixamo-Bewegungen des Axtkämpfers als FBX: breathing-idle (mit Figur), running,
   attack-downward, attack-horizontal, walking-to-dying. Daraus `vikings/modelle/axtkaempfer-80k.glb` und `-250k.glb`.
 - `mixamo/schildtraeger/`, `mixamo/draugr/`, `mixamo/frostriese/` (4.12.): dieselben fünf Bewegungen je Figur.
