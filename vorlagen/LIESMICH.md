@@ -20,6 +20,21 @@ Die Fassungen fürs Spiel entstehen daraus mit `../werkzeug/figur-stufen.mjs` (s
   Handy): 1,96 Mio. Dreiecke, Farbe/ORM/Normal in 4K, mit gltfpack gepackt (Meshopt), ohne Skelett. Die Figur schaut
   hier nach +x und hat die Mitte im Ursprung; `figur-stufen.mjs` dreht sie nach vorn und stellt sie auf den Boden.
 - `axtkaempfer-fuer-mixamo.zip` (0,9 MB): Hilfsfigur für Mixamo, 24.000 Dreiecke, 180 cm.
+- **21.12.2026, über den Tripo-Konnektor erzeugt** (je etwa 2 Mio. Dreiecke, 12 MB, Bilder 2048, ohne PBR, 40 Credits je
+  Modell). Daraus jeweils `vikings/modelle/dorf/<name>-s2|s3.glb` (30.000 Flächen):
+  - `holzfaellerlager-stufe3-original.glb` (S.4): Werkstatt mit Kran, Holzstapel, Karren. Im Spiel kleiner (9 m).
+  - `eisenmine-stufe3-original.glb` (S.9): Förderturm mit Leiter auf Felshügel, zwei Stollen, Lagerhaus. 270°.
+  - `schmiede-stufe3-original.glb` (S.13): Steinhaus mit hohem Schornstein, Ambosse, Schilde. 270°.
+  - `trainingsplatz-stufe3-original.glb` (S.15): großer Platz mit Zaun, Puppen, Hütte; sehr flach.
+  - `kaserne-stufe2-original.glb` (S.21): langes Haus, Waffengestelle, Schilde. 270°.
+  - `kaserne-stufe3-original.glb` (S.22, zweiter Versuch ohne Turm): lange Halle, Vordach mit Schilden, rote Banner. 180°.
+  - `methalle-stufe2-original.glb` (S.23, zweiter Versuch): lange, niedrige Festhalle mit Bänken. 270°.
+  - `methalle-stufe3-original.glb` (S.24, zweiter Versuch): sehr lange Königshalle, Schilde, rote Banner. 270°.
+  - `werft-stufe2-original.glb` (S.25): Bootsrumpf unter einem Dach, Kran.
+  - `werft-stufe3-original.glb` (S.26): Langschiff mit rot-weißem Segel, Werkstatt. Im Spiel 12,6 m lang (Platz bleibt).
+  - `brunnen-original.glb` (D.1, Schmuck): noch nicht im Spiel.
+  - `kaserne-stufe3-alt-`, `methalle-stufe2-alt-`, `methalle-stufe3-alt-original.glb`: erste, verworfene Versuche
+    (Kaserne mit Pagoden-Turm, Methallen zu klein).
 - `mixamo/axtkaempfer/` (kommt noch): Breathing Idle („With Skin“), Running (In Place), Standing Melee Attack
   Downward, Standing Melee Attack Horizontal, Walking To Dying (alle „Without Skin“).
 
